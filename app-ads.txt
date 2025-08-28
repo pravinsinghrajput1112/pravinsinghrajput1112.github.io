@@ -1,0 +1,2 @@
+#Grocery Shopping AI app
+google.com, pub-7263495228147806, DIRECT, f08c47fec0942fa0
