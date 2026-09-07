@@ -6,3 +6,5 @@ google.com, pub-7263495228147806, DIRECT, f08c47fec0942fa0
 
 #SmartTip AI app
 google.com, pub-7263495228147806, DIRECT, f08c47fec0942fa0
+
+google.com, pub-2606184827403666, DIRECT, f08c47fec0942fa0
