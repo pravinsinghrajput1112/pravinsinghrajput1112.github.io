@@ -354,5 +354,5 @@ Optimanetwork.com, 320005, RESELLER
 zetaglobal.net, 551, RESELLER
 limpid.tv, 929556, RESELLER
 
-# Meta Audience Network (PDF Reader & Maker - Scanner, AdMob mediation bidding): Meta app ID
-facebook.com, 2155206355115193, RESELLER, c3e20eee3f780d68
+# Meta Audience Network (PDF Reader & Maker - Scanner): the line Meta gives for app verification (business ID)
+facebook.com, 3695326203951804, DIRECT, c3e20eee3f780d68
