@@ -353,3 +353,6 @@ rubiconproject.com, 26250, RESELLER
 Optimanetwork.com, 320005, RESELLER
 zetaglobal.net, 551, RESELLER
 limpid.tv, 929556, RESELLER
+
+# Meta Audience Network (PDF Reader & Maker - Scanner, AdMob mediation bidding): Meta app ID
+facebook.com, 2155206355115193, RESELLER, c3e20eee3f780d68
